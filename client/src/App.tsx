@@ -5,7 +5,7 @@
 // useState holds the message, useEffect runs the fetch once
 // when the component first loads.
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, type JSX } from 'react';
 
 function App(): JSX.Element {
   const [message, setMessage] = useState<string>('Loading...');
