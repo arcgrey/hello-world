@@ -5,7 +5,7 @@
 // As your app grows, add more routes here or
 // split them into separate files (e.g. users.ts, products.ts).
 
-import { Router, Request, Response } from 'express';
+import { Router, type Request, type Response } from 'express';
 
 const router = Router();
 
